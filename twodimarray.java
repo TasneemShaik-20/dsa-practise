@@ -32,9 +32,9 @@ public class twodimarray {
 
         // noofSeven(array,7);
         
-        int array[][]={{1,4,9},
+        int array[][]={{1,8,9},
                        {11,4,3},
-                       {2,2,3}};
+                       {2,2,5}};
        
         System.out.println(sumofnumbers(array));
                  
